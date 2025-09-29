@@ -19,7 +19,6 @@ public class User {
 
     @Column(unique = true, nullable = false)
     private String phone;
-
     private String password;
     private String role; // "customer" or "admin"
 }
